@@ -1,6 +1,6 @@
 ![Hattie Seraphim Schwarz · IT specialist for system integration in training · Hesse, Germany](banner.png)
 
-## Hi, I'm Hattie
+## Hi, I'm Hattie Seraphim
 
 I'm training to become an **IT specialist for system integration** (German: *Fachinformatikerin für Systemintegration*) at Berufsbildungswerk Südhessen in Germany, since July 2026. I enjoy databases, servers and anything that can be automated.
 
