@@ -1,20 +1,26 @@
-# Hi, I'm Hattie
+![Hattie Seraphim Schwarz · IT specialist for system integration in training · Hesse, Germany](banner.png)
 
-I'm training to become an IT specialist for system integration (German: Fachinformatikerin für Systemintegration) at Berufsbildungswerk Südhessen in Germany, since July 2026. I enjoy databases, servers and anything that can be automated.
+## Hi, I'm Hattie
 
-I'm currently looking for an internship. You'll find more about me, my career path and my projects on my website, available in English, German, Dutch, Italian, French and Spanish: seraphimsracedata.github.io
-Projects
+I'm training to become an **IT specialist for system integration** (German: *Fachinformatikerin für Systemintegration*) at Berufsbildungswerk Südhessen in Germany, since July 2026. I enjoy databases, servers and anything that can be automated.
 
-    Time tracking: a system for recording working hours, from the database and the HTML interface to setting up and managing the server
-    Motorcycle telemetry: capturing riding data from a motorcycle and making it visible
-    Notebook rollout: staging and rollout of notebooks, ready for their users
+**I'm currently looking for an internship.** You'll find more about me, my career path and my projects on my website, available in English, German, Dutch, Italian, French and Spanish:
+**[seraphimsracedata.github.io](https://seraphimsracedata.github.io/?lang=en)**
 
-Tools and skills
+### Projects
 
-MariaDB MySQL SQLite HTML Server setup & administration Microsoft Office Staging & rollout Data profiling & cleansing Automation
-Languages
+- **[Time tracking](https://seraphimsracedata.github.io/?lang=en#projekt-arbeitszeiterfassung)**: a system for recording working hours, from the database and the HTML interface to setting up and managing the server
+- **[Motorcycle telemetry](https://seraphimsracedata.github.io/?lang=en#projekt-motorrad-telemetrie)**: capturing riding data from a motorcycle and making it visible
+- **[Notebook rollout](https://seraphimsracedata.github.io/?lang=en#projekt-notebook-rollout)**: staging and rollout of notebooks, ready for their users
+
+### Tools and skills
+
+`MariaDB` `MySQL` `SQLite` `HTML` `Server setup & administration` `Microsoft Office` `Staging & rollout` `Data profiling & cleansing` `Automation`
+
+### Languages
 
 German (native) · English
-Get in touch
 
-Use the contact form on my website.
+### Get in touch
+
+Use the contact form on my [website](https://seraphimsracedata.github.io/?lang=en#kontakt).
